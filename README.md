@@ -179,7 +179,7 @@ streamlit run app.py
 
 * B V Poorna Sree
 * D Yashwanth
-* G Raja
+* [G Raja](https://github.com/GundabattulaRaja)
 * A Hemanth Kumar
 * Under the guidence of Dr.Ravi Kiran (Prof. of Raghu Institute of Technology)
 ---
